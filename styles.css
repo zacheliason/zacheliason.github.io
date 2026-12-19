@@ -2,27 +2,29 @@ body {
   max-width: 640px;
   margin: 0 auto;
   padding: 3rem 1.25rem;
-  color: #111;
-  background: #fff;
+  color: black;
+  background: white;
   font-size: 18px;
   line-height: 1.55;
 }
 
 h1,
 h2 {
-  color: #cc0000;
-  font-weight: 700;
+  color: red;
   line-height: 1.2;
 }
 
 h1 {
   margin: 0 0 1.25rem;
-  font-size: 1.6em;
+  font-size: 3em;
+  font-weight: 200;
+  text-decoration: underline;
 }
 
 h2 {
   margin: 2.25rem 0 0.75rem;
   font-size: 1.25em;
+  font-weight: 700;
 }
 
 p {
@@ -39,7 +41,7 @@ li {
 }
 
 a {
-  color: #0000ee;
+  color: blue;
   text-decoration: underline;
 }
 
@@ -55,6 +57,10 @@ hr {
 
 footer p {
   margin-bottom: 0;
+}
+
+span {
+  color: blue;
 }
 
 @media (max-width: 480px) {
