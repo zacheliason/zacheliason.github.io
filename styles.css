@@ -4,13 +4,13 @@ body {
   padding: 3rem 1.25rem;
   color: #111;
   background: #fff;
-  font-family: alverata, Georgia, "Times New Roman", serif;
   font-size: 18px;
   line-height: 1.55;
 }
 
 h1,
 h2 {
+  color: #cc0000;
   font-weight: 700;
   line-height: 1.2;
 }
@@ -39,7 +39,7 @@ li {
 }
 
 a {
-  color: #0645ad;
+  color: #0000ee;
   text-decoration: underline;
 }
 
