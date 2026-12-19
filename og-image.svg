@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f5f0"/>
+  <circle cx="600" cy="235" r="105" fill="#d7d0c4"/>
+  <path d="M390 585c20-145 105-210 210-210s190 65 210 210" fill="#b7c2ce"/>
+  <text x="600" y="110" fill="#111" font-family="Georgia, serif" font-size="42" text-anchor="middle">Zach Eliason</text>
+  <text x="600" y="615" fill="#111" font-family="Georgia, serif" font-size="24" text-anchor="middle">Software engineer building ML systems for genetics.</text>
+</svg>
